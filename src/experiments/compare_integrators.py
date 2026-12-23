@@ -16,3 +16,5 @@ plt.xlabel("Position q")
 plt.ylabel("Momentum p")
 plt.title("Phase space trajectory")
 plt.show()
+
+##dang not working
